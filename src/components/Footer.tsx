@@ -51,9 +51,19 @@ export default function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-[#0c4a6e] pt-6 text-xs text-[#94a3b8] sm:flex-row sm:items-center">
-          <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Operated by {LEGAL_OWNER.name}, {LEGAL_OWNER.location}.
-          </p>
+          <div className="space-y-1">
+            <p>
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-white underline underline-offset-2 hover:text-[#5eead4]"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
+            </p>
+            <p>© {new Date().getFullYear()} {SITE_DOMAIN}. All rights reserved.</p>
+          </div>
           <p>
             Contact: <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-white">{LEGAL_OWNER.email}</a>
           </p>

@@ -5,7 +5,7 @@ export const SITE_TAGLINE = "US Apartment Laundromat vs. Portable Washer Cost Ca
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
 
 export const LEGAL_OWNER = {
-  name: "CARLOS LINGAN BORJA",
+  name: "CARLOS EDEN LINGAN BORJA",
   location: "Lima, Peru",
   email: "info@charlielingan.com",
 };
